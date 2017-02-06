@@ -1,7 +1,6 @@
 The following steps need to be performed to set up Expipe in CINPLA:
 
 - [Setup Norstore](CINPLA_setup_Norstore)
-- [Mount Norstore](CINPLA_mount_Norstore)
 - [Install Anaconda](https://www.continuum.io/downloads)
 - Open a terminal with Anaconda
 - Install expipe and the other applications: `conda install expipe expipe-browser exdir-browser`
