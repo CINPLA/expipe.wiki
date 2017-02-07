@@ -11,10 +11,29 @@ The following steps need to be performed to set up Expipe in CINPLA:
 import expipe
 expipe.configure(
     data_path="Z:\norstore",
-    email="",
-    password="",
+    email="<write your email here>",
+    password="<write your password here>",
     url_prefix="expipe-26506",
     api_key="AIzaSyAjGqZwiCKS2333m820e9UdZ7jbnkfEpjw"
 )
 ```
 You might need to change the data_path if you have a different path to Norstore. On Linux this should be `/media/norstore`.
+
+## Testing ##
+
+**WARNING**: Tests can be destructive and have to be run on a different server. Use `expipe-debug.firebaseio.com` for testing.
+
+A separate config file needs to be created if you want to run tests. The config file needs to be placed in `~/.config/expipe/test-config.yaml` and must have the key `allow_tests: true`. Here is an example:
+
+```yaml
+allow_tests: true
+data_path: '/tmp/expipe-data'
+firebase:
+  email: <needs to be changed>
+  password: <needs to be changed>
+  config:
+    apiKey: AIzaSyBnbsraKxrO8zv1qVZeAvJR4fEWzExQhOM
+    authDomain: expipe-debug.firebaseapp.com
+    databaseURL: https://expipe-debug.firebaseio.com
+    storageBucket: expipe-debug.appspot.com
+```
