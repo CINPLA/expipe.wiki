@@ -3,7 +3,8 @@ The following steps need to be performed to set up Expipe in CINPLA:
 - [Setup Norstore](CINPLA_setup_Norstore)
 - [Install Anaconda](https://www.continuum.io/downloads)
 - Open a terminal with Anaconda
-- Install expipe and the other applications: `conda install -c cinpla -c conda-forge expipe expipe-browser exdir-browser`
+- Install expipe and the other applications: 
+`conda install -c cinpla -c conda-forge expipe expipe-browser exdir-browser` and in addition `pip install pyqt5 pyrebase`
 - Open Jupyter Notebook: `jupyter notebook`
 - Configure expipe by running the following code in the notebook. Add your email and password before running the code.
 
