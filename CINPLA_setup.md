@@ -6,9 +6,14 @@ The following steps need to be performed to set up Expipe in CINPLA:
 - Install expipe and the other applications: 
 
     ```
-    conda install -c cinpla -c conda-forge expipe expipe-browser exdir-browser
+    conda install expipe expipe-browser exdir-browser -c defaults -c conda-forge -c cinpla
+    pip install pyrebase
+    ```
 
-    pip install pyqt5 pyrebase
+- *Only if you are on Linux*, do the following (because there is a bug with OpenGL in PyQt):
+
+    ```
+    pip install pyqt5
     ```
 
 - Open Jupyter Notebook: `jupyter notebook`
