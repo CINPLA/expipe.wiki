@@ -6,6 +6,8 @@ The following steps need to be performed to set up Expipe in CINPLA:
 - Install expipe and the other applications: 
 
     ```
+    conda create -n expipe
+    source activate expipe
     conda install expipe expipe-browser exdir-browser -c defaults -c conda-forge -c cinpla
     pip install pyrebase
     ```
