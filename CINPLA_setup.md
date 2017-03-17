@@ -15,7 +15,7 @@ The following steps need to be performed to set up Expipe in CINPLA:
 - *Only if you are on Linux*, do the following (because there is a bug with OpenGL in PyQt):
 
     ```
-    pip install pyqt5
+    pip install pyqt5==5.7 sip==4.18
     ```
 
 - Open Jupyter Notebook: `jupyter notebook`
