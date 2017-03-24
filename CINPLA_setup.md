@@ -8,7 +8,7 @@ The following steps need to be performed to set up Expipe in CINPLA:
     ```
     conda create -n expipe
     source activate expipe
-    conda install expipe expipe-browser exdir-browser expipe-io-neuro pyxona exana -c defaults -c conda-forge -c cinpla
+    conda install expipe expipe-browser exdir-browser expipe-io-neuro pyxona exana -c defaults -c cinpla -c conda-forge
     pip install pyrebase
     ```
 
