@@ -6,7 +6,7 @@ The following steps need to be performed to set up Expipe in CINPLA:
 - Install expipe and the other applications: 
 
     ```
-    conda create -n expipe
+    conda create -n expipe python=3.5
     source activate expipe
     conda install expipe expipe-browser exdir-browser expipe-io-neuro pyxona exana -c defaults -c cinpla -c conda-forge
     pip install pyrebase
