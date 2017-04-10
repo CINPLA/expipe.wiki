@@ -33,6 +33,22 @@ expipe.configure(
 ```
 You might need to change the data_path if you have a different path to Norstore. On Linux this should be `/media/norstore/server`.
 
+## Config file ##
+
+If you want to copy and paste the config, here is an example config file:
+
+```yaml
+data_path: 'W:\norstore\server'
+firebase:
+  email: your@email.com
+  password: yourpassword
+  config:
+    apiKey: AIzaSyAjGqZwiCKS2333m820e9UdZ7jbnkfEpjw
+    authDomain: expipe-26506.firebaseapp.com
+    databaseURL: https://expipe-26506.firebaseio.com
+    storageBucket: expipe-26506.appspot.com
+```
+
 ## Testing ##
 
 **WARNING**: Tests can be destructive and have to be run on a different server. Use `expipe-debug.firebaseio.com` for testing.
