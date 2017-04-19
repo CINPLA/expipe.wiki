@@ -1,3 +1,8 @@
+# Note
+to change user access
+`chmod -R g+rwx mappenavn`
+
+
 # Register to get access to Norstore
 
 Our Norstore account have the project number: NS9048K
