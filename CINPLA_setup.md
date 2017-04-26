@@ -24,7 +24,7 @@ The following steps need to be performed to set up Expipe in CINPLA:
 ```python
 import expipe
 expipe.configure(
-    data_path="W:\norstore\server",
+    data_path="W:\\server",
     email="<write your email here>",
     password="<write your password here>",
     url_prefix="expipe-26506",
