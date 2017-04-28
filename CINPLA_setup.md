@@ -24,7 +24,7 @@ The following steps need to be performed to set up Expipe in CINPLA:
 ```python
 import expipe
 expipe.configure(
-    data_path="W:\\server",
+    data_path="/norstore_osl/projects/NS9048K/server",
     email="<write your email here>",
     password="<write your password here>",
     url_prefix="expipe-26506",
@@ -38,7 +38,10 @@ You might need to change the data_path if you have a different path to Norstore.
 If you want to copy and paste the config, here is an example config file:
 
 ```yaml
-data_path: 'W:\norstore\server'
+data_path: /norstore_osl/projects/NS9048K/server
+server:
+  username: <norstore username>
+  hostname: login.norstore.uio.no
 firebase:
   email: your@email.com
   password: yourpassword
