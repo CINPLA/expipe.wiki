@@ -38,8 +38,9 @@ You might need to change the data_path if you have a different path to Norstore.
 If you want to copy and paste the config, here is an example config file:
 
 ```yaml
-data_path: /norstore_osl/projects/NS9048K/server
+data_path: w:\\server
 server:
+  data_path: /norstore_osl/projects/NS9048K/server
   username: <norstore username>
   hostname: login.norstore.uio.no
 firebase:
